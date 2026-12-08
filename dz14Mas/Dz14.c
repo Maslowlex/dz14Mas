@@ -14,7 +14,6 @@ int average_plus(int* a, int n)
 
     average = sum / n;
 
-    // Проверяем, поместятся ли новые значения в тип int.
     for (int i = 0; i < n; i++) {
         if (*(a + i) < average) {
             value = *(a + i) + average;
