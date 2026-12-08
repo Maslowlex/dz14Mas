@@ -6,7 +6,7 @@
 <img width="759" height="427" alt="image" src="https://github.com/user-attachments/assets/966ec90f-4098-47bb-ad03-78d6422110f5" />
 ---
 
-## 1. Алгоритм и блок-схема
+## 1. Алгоритм
 
 ## Алгоритм решения задачи
 
