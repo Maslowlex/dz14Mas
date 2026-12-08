@@ -3,9 +3,7 @@
 
 ## Условие задачи
 
-<img width="652" height="75" alt="image" src="https://github.com/user-attachments/assets/2e86bcbb-9c03-470d-9a60-b1b0e34f7f2b" />
-<img width="635" height="43" alt="image" src="https://github.com/user-attachments/assets/e7abb91b-786a-455f-90e8-547c35218739" />
-
+<img width="759" height="427" alt="image" src="https://github.com/user-attachments/assets/966ec90f-4098-47bb-ad03-78d6422110f5" />
 ---
 
 ## 1. Алгоритм и блок-схема
@@ -54,7 +52,7 @@
 
 ## 2. Результат работы программы
 
-<img width="1112" height="337" alt="image" src="https://github.com/user-attachments/assets/96f1be01-4c05-4704-ad16-8adc160c22b4" />
+<img width="1098" height="220" alt="image" src="https://github.com/user-attachments/assets/f25218d7-bb92-4b0b-ae6a-0e8198cc80cc" />
 
 ## 3. Информация о разработчике
 
